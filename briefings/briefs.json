@@ -2,6 +2,14 @@
   "featured": "the-35-ways-ai-models-charge",
   "entries": [
     {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "href": "/briefings/2026-11-30/",
+      "date_line": "November 30, 2026 · JerryWLambert.com AI Briefing",
+      "title": "Daily Model Brief, November 30, 2026",
+      "summary": "No vendor changed the list token price of an existing text model since Friday morning. Anthropic ends fast mode on Claude Opus 4.8 and retires Claude Sonnet 4.5 today, Mistral dropped its Multimodal Embed model from its lists and put Voxtral Small back on its price list at $0.004 per minute of audio, and Anthropic added a rate-limit warning to its fast mode documentation."
+    },
+    {
       "id": "2026-11-27",
       "date": "2026-11-27",
       "href": "/briefings/2026-11-27/",
