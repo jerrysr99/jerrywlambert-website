@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-02",
+   "date": "2026-12-02",
+   "href": "/briefings/2026-12-02/",
+   "date_line": "December 2, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 2, 2026",
+   "summary": "OpenAI now lists GPT-5.6 Sol at $5.00 input and $30.00 output per million tokens after its promotion ended, up from $4.00 and $20.00. Z.ai launched GLM-5.4 at the same price as GLM-5.3, OpenAI set June 1, 2027 shutdowns for gpt-live-1 and gpt-realtime-2, Perplexity made two models free on its Orchestrator API through December 15, and OpenAI now lists Europe, the UK and Switzerland as supported regions for dots."
+  },
+  {
    "id": "2026-12-01",
    "date": "2026-12-01",
    "href": "/briefings/2026-12-01/",
