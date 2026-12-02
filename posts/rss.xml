@@ -6,7 +6,27 @@
     <atom:link href="https://jerrywlambert.com/posts/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Executive field notes on AI transformation, from someone running production AI workloads — not commenting from the sidelines.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 11 Nov 2026 19:46:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:22:19 +0000</lastBuildDate>
+    <item>
+      <title>The human definition of mathematics has been surpassed by AI.</title>
+      <link>https://jerrywlambert.com/posts/the-human-definition-of-mathematics-has-been-surpassed-by-ai.html</link>
+      <guid isPermaLink="true">https://jerrywlambert.com/posts/the-human-definition-of-mathematics-has-been-surpassed-by-ai.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:18:00 -0600</pubDate>
+      <description>That is my view. Bernhard Riemann posed his hypothesis in 1859, about 167 years ago.</description>
+      <content:encoded><![CDATA[        <p>That is my view.</p>
+
+        <p>Bernhard Riemann posed his hypothesis in 1859, about 167 years ago. On November 20, 2026, Anthropic mathematician Levent Alpöge announced a proof he found with Claude over about six weeks. The original Lean proof was about 17 million lines across 175,187 files. On November 21, the Lean Focused Research Organization and the Mathlib Initiative certified the statement and the proof. Andrew Sutherland at MIT independently checked it. One independent group wrote that they checked the formal proof only and did not read it. The Clay Mathematics Institute has not accepted the result as settled.</p>
+
+        <p>Later in November, Anthropic released theoretical papers on lattice cryptography. That mathematics underpins two post-quantum standards, ML-KEM and ML-DSA, meant to protect encrypted data and personal information, including banking and health records. Unreleased Claude models found an algorithm that, in theory, solves some of the problems behind those standards on a quantum computer faster than previously known methods, but only at key sizes far larger than anyone uses. Today's systems are not broken. At today's key sizes, it is still far slower than existing methods.</p>
+
+        <p>Here is my concern. If AI can find attacks on the math that security rests on faster than people can, the protection of personal information depends on math we may no longer be the best at.</p>
+
+        <p>I come from telecom rating. You do not trust a number until you can replay the record. Prove it first. Then trust it.</p>
+
+        <p>This is not only that we could not. AI is solving math problems people cannot, and we still do not understand how it was done. If human knowledge defines mathematics, then what AI is doing is something else.</p>
+
+        <p><a href="https://jerrywlambert.com/posts/if-the-models-get-ten-times-smarter-how-would-you-know.html">https://jerrywlambert.com/posts/if-the-models-get-ten-times-smarter-how-would-you-know.html</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Grok 4.8 Will Delete Its Way to Massive Improvement</title>
       <link>https://jerrywlambert.com/posts/grok-4-8-will-delete-its-way-to-massive-improvement.html</link>
