@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-03",
+   "date": "2026-12-03",
+   "href": "/briefings/2026-12-03/",
+   "date_line": "December 3, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 3, 2026",
+   "summary": "MiniMax released its open-weight MiniMax-M4 flagship at $0.80 input and $3.10 output per million tokens. Google deprecated Gemini 4 Argon, which routes to Gemini 4 Carbon at the same price from December 15, and launched Gemini 4 Live at Gemini 3.8 Live's price, Perplexity added Amazon's Ergo 1.0 to its Orchestrator API, and OpenAI made dots available on ChatGPT Plus worldwide."
+  },
+  {
    "id": "2026-12-02",
    "date": "2026-12-02",
    "href": "/briefings/2026-12-02/",
