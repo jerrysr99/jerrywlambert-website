@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-04",
+   "date": "2026-12-04",
+   "href": "/briefings/2026-12-04/",
+   "date_line": "December 4, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 4, 2026",
+   "summary": "Alibaba added Qwen4-35B-A3B to its price list at $0.06 input and $0.36 output per million tokens. Perplexity added Gemini 4 Carbon to its Orchestrator API at Google's price and moved its Agent API high effort level to Code Mode, Google now keeps evicted Gemini 4 implicit cache prefixes on durable storage at no extra fee, and Grok Bot 1.7.0 lets a routine fill your saved logins."
+  },
+  {
    "id": "2026-12-03",
    "date": "2026-12-03",
    "href": "/briefings/2026-12-03/",
