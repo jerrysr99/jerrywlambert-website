@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-07",
+   "date": "2026-12-07",
+   "href": "/briefings/2026-12-07/",
+   "date_line": "December 7, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 7, 2026",
+   "summary": "OpenAI's API pricing now lists a 40% uplift for Private Inference, Alibaba added lower Global deployment prices for Qwen4-Max and Qwen3.8-Omni-Flash, Cohere released its open-weight Transcribe 2 speech models, and Perplexity says failed Context API results are not billed. No vendor changed a list token price on an existing text model since Friday."
+  },
+  {
    "id": "2026-12-04",
    "date": "2026-12-04",
    "href": "/briefings/2026-12-04/",
