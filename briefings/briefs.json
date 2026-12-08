@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-08",
+   "date": "2026-12-08",
+   "href": "/briefings/2026-12-08/",
+   "date_line": "December 8, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 8, 2026",
+   "summary": "Alibaba added Global deployment prices in the Singapore section of its price list for Qwen3.7-Plus, Qwen3.8-Flash and Qwen-Image-3.0-Pro, listed its new HappyWan video models and added Qwen-Audio-3.1-Understanding, Microsoft Foundry pushed back retirement dates for several Cohere and DeepSeek models, and Grok Bot's 1.7.0 release notes now describe new Pages features. No vendor changed a list token price on an existing text model since Monday."
+  },
+  {
    "id": "2026-12-07",
    "date": "2026-12-07",
    "href": "/briefings/2026-12-07/",
