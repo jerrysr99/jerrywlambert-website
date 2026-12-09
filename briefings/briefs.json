@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-09",
+   "date": "2026-12-09",
+   "href": "/briefings/2026-12-09/",
+   "date_line": "December 9, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 9, 2026",
+   "summary": "Google made Nano Banana 3 generally available at Nano Banana 2.1 prices with a new 8K tier and set a December 15 shutdown for Lyria RealTime, Meta released Muse Ember 1.1, free through December 15 and then 30% below Muse Ember 1.0, and Grok Bot shipped version 1.9.0. No vendor changed a list token price on an existing text model since Tuesday."
+  },
+  {
    "id": "2026-12-08",
    "date": "2026-12-08",
    "href": "/briefings/2026-12-08/",
