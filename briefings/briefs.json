@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "href": "/briefings/2026-12-10/",
+   "date_line": "December 10, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 10, 2026",
+   "summary": "Anthropic launched async tools on its Messages API with no token price change, Perplexity set a January 22 sunset for Claude Opus 4.5 and Claude Sonnet 4.5 on its Agent API, Microsoft pushed back the retirement of its Azure OpenAI tts, tts-hd and whisper models, and Grok Bot shipped version 1.10.0. No vendor changed a list token price on an existing text model since Wednesday."
+  },
+  {
    "id": "2026-12-09",
    "date": "2026-12-09",
    "href": "/briefings/2026-12-09/",
