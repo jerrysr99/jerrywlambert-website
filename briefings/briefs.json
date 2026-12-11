@@ -2,10 +2,18 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-11",
+   "date": "2026-12-11",
+   "href": "/briefings/2026-12-11/",
+   "date_line": "December 11, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 11, 2026",
+   "summary": "Google released Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models, with Transcribe 1 priced 37.5% below Gemini 3.5 Transcribe, and announced that from January 12, 2027 Gemini 4 cache writes cost 1.25 times the base input rate. Alibaba listed GLM-5.4 at GLM-5.3 prices, Gemini Omni 1.1 Flash now routes to 1.2 Flash, Perplexity removed GPT-5 mini and GPT-5 nano from its Orchestrator API as OpenAI shuts down its GPT-5 models today, and no hosted agent platform changed. No vendor changed a list token price on an existing text model since Thursday."
+  },
+  {
    "id": "2026-12-10",
    "date": "2026-12-10",
    "href": "/briefings/2026-12-10/",
-   "date_line": "December 10, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 10, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 10, 2026",
    "summary": "Anthropic launched async tools on its Messages API with no token price change, Perplexity set a January 22 sunset for Claude Opus 4.5 and Claude Sonnet 4.5 on its Agent API, Microsoft pushed back the retirement of its Azure OpenAI tts, tts-hd and whisper models, and Grok Bot shipped version 1.10.0. No vendor changed a list token price on an existing text model since Wednesday."
   },
@@ -13,7 +21,7 @@
    "id": "2026-12-09",
    "date": "2026-12-09",
    "href": "/briefings/2026-12-09/",
-   "date_line": "December 9, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 9, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 9, 2026",
    "summary": "Google made Nano Banana 3 generally available at Nano Banana 2.1 prices with a new 8K tier and set a December 15 shutdown for Lyria RealTime, Meta released Muse Ember 1.1, free through December 15 and then 30% below Muse Ember 1.0, and Grok Bot shipped version 1.9.0. No vendor changed a list token price on an existing text model since Tuesday."
   },
@@ -21,7 +29,7 @@
    "id": "2026-12-08",
    "date": "2026-12-08",
    "href": "/briefings/2026-12-08/",
-   "date_line": "December 8, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 8, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 8, 2026",
    "summary": "Alibaba added Global deployment prices in the Singapore section of its price list for Qwen3.7-Plus, Qwen3.8-Flash and Qwen-Image-3.0-Pro, listed its new HappyWan video models and added Qwen-Audio-3.1-Understanding, Microsoft Foundry pushed back retirement dates for several Cohere and DeepSeek models, and Grok Bot's 1.7.0 release notes now describe new Pages features. No vendor changed a list token price on an existing text model since Monday."
   },
@@ -29,7 +37,7 @@
    "id": "2026-12-07",
    "date": "2026-12-07",
    "href": "/briefings/2026-12-07/",
-   "date_line": "December 7, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 7, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 7, 2026",
    "summary": "OpenAI's API pricing now lists a 40% uplift for Private Inference, Alibaba added lower Global deployment prices for Qwen4-Max and Qwen3.8-Omni-Flash, Cohere released its open-weight Transcribe 2 speech models, and Perplexity says failed Context API results are not billed. No vendor changed a list token price on an existing text model since Friday."
   },
@@ -37,7 +45,7 @@
    "id": "2026-12-04",
    "date": "2026-12-04",
    "href": "/briefings/2026-12-04/",
-   "date_line": "December 4, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 4, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 4, 2026",
    "summary": "Alibaba added Qwen4-35B-A3B to its price list at $0.06 input and $0.36 output per million tokens. Perplexity added Gemini 4 Carbon to its Orchestrator API at Google's price and moved its Agent API high effort level to Code Mode, Google now keeps evicted Gemini 4 implicit cache prefixes on durable storage at no extra fee, and Grok Bot 1.7.0 lets a routine fill your saved logins."
   },
@@ -45,7 +53,7 @@
    "id": "2026-12-03",
    "date": "2026-12-03",
    "href": "/briefings/2026-12-03/",
-   "date_line": "December 3, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 3, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 3, 2026",
    "summary": "MiniMax released its open-weight MiniMax-M4 flagship at $0.80 input and $3.10 output per million tokens. Google deprecated Gemini 4 Argon, which routes to Gemini 4 Carbon at the same price from December 15, and launched Gemini 4 Live at Gemini 3.8 Live's price, Perplexity added Amazon's Ergo 1.0 to its Orchestrator API, and OpenAI made dots available on ChatGPT Plus worldwide."
   },
@@ -53,7 +61,7 @@
    "id": "2026-12-02",
    "date": "2026-12-02",
    "href": "/briefings/2026-12-02/",
-   "date_line": "December 2, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 2, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 2, 2026",
    "summary": "OpenAI now lists GPT-5.6 Sol at $5.00 input and $30.00 output per million tokens after its promotion ended, up from $4.00 and $20.00. Z.ai launched GLM-5.4 at the same price as GLM-5.3, OpenAI set June 1, 2027 shutdowns for gpt-live-1 and gpt-realtime-2, Perplexity made two models free on its Orchestrator API through December 15, and OpenAI now lists Europe, the UK and Switzerland as supported regions for dots."
   },
@@ -61,7 +69,7 @@
    "id": "2026-12-01",
    "date": "2026-12-01",
    "href": "/briefings/2026-12-01/",
-   "date_line": "December 1, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "December 1, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, December 1, 2026",
    "summary": "Google's Gemini 4 Argon and Carbon prices doubled today as scheduled, to $4.00 input and $20.00 output per million tokens. Anthropic retired Claude Sonnet 4.5 and fast mode on Claude Opus 4.8, OpenAI shut down three older image models and now points GPT-5 and o3 users to GPT-6.2 Sol, and Mistral deprecated Codestral 25.08 ahead of its retirement on December 31."
   },
@@ -69,7 +77,7 @@
    "id": "2026-11-30",
    "date": "2026-11-30",
    "href": "/briefings/2026-11-30/",
-   "date_line": "November 30, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 30, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 30, 2026",
    "summary": "No vendor changed the list token price of an existing text model since Friday morning. Anthropic ends fast mode on Claude Opus 4.8 and retires Claude Sonnet 4.5 today, Mistral dropped its Multimodal Embed model from its lists and put Voxtral Small back on its price list at $0.004 per minute of audio, and Anthropic added a rate-limit warning to its fast mode documentation."
   },
@@ -77,7 +85,7 @@
    "id": "2026-11-27",
    "date": "2026-11-27",
    "href": "/briefings/2026-11-27/",
-   "date_line": "November 27, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 27, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 27, 2026",
    "summary": "Alibaba listed its decision-model in four more regions at $0.042 per million input tokens and ended the free quota on qwen3.7-max. Mistral added an open-weight multimodal embedding model and set Friday, April 30, 2027 retirements for three older Voxtral models. No list token price changed on an existing text model since Thursday."
   },
@@ -85,7 +93,7 @@
    "id": "2026-11-26",
    "date": "2026-11-26",
    "href": "/briefings/2026-11-26/",
-   "date_line": "November 26, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 26, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 26, 2026",
    "summary": "Microsoft's Foundry moved the retirement of xAI's Grok 4 and Grok Code Fast 1 to Wednesday, February 3, 2027. Grok Bot shipped version 1.3.0, and Perplexity added a Time Machine option to its Search and Context APIs. No list token price changed on an existing text model since Wednesday."
   },
@@ -93,7 +101,7 @@
    "id": "2026-11-25",
    "date": "2026-11-25",
    "href": "/briefings/2026-11-25/",
-   "date_line": "November 25, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 25, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 25, 2026",
    "summary": "OpenAI released healthcare versions of four GPT-6 models at the same prices as the base models and moved its cutoff for new self-serve fine-tuning jobs up to Tuesday, December 15, 2026. Perplexity's Orchestrator API added Gemini 4 Neon and Gemini 4 Hydrogen at Google's list prices. No list token price changed on an existing text model since Tuesday."
   },
@@ -101,7 +109,7 @@
    "id": "2026-11-24",
    "date": "2026-11-24",
    "href": "/briefings/2026-11-24/",
-   "date_line": "November 24, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 24, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 24, 2026",
    "summary": "Microsoft moved the Azure Foundry retirement of Llama 4 Maverick, Llama 4 Scout and Llama 3.3 70B to Wednesday, February 3, 2027, and Perplexity added Gemini 4 Neon to its Agent API at Google's list price. xAI's price list no longer shows the retired grok-build-0.1. No list token price changed on an existing text model since Monday."
   },
@@ -109,7 +117,7 @@
    "id": "2026-11-23",
    "date": "2026-11-23",
    "href": "/briefings/2026-11-23/",
-   "date_line": "November 23, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 23, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 23, 2026",
    "summary": "xAI says grok-build-0.1 reached end of life on Thursday, November 19 and is no longer served on its API. StepFun began billing its StepAudio 3 voice models overnight, and Alibaba added a live voice model billed by the second and listed Qwen4-Max in its United States (Virginia) region. No list token price changed on an existing text model since Friday."
   },
@@ -117,7 +125,7 @@
    "id": "2026-11-20",
    "date": "2026-11-20",
    "href": "/briefings/2026-11-20/",
-   "date_line": "November 20, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 20, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 20, 2026",
    "summary": "Google released Genie 4, a real-time world generation model, at $1.50 per million input tokens and $17.50 per million video output tokens, about $0.10 per second of video. OpenAI released GPT-Live-1.1 for voice at the same $0.05 per minute and added a $0.02 per minute standby rate, and says it is winding down Flex processing."
   },
@@ -125,7 +133,7 @@
    "id": "2026-11-19",
    "date": "2026-11-19",
    "href": "/briefings/2026-11-19/",
-   "date_line": "November 19, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 19, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 19, 2026",
    "summary": "Google launched Gemini 4 Neon at $3.00 input and $15.00 output per million tokens, between today's Gemini 4 Argon price and the price Argon moves to on December 1. Perplexity priced two new contextualized embedding models, and OpenAI set January 11, 2027 to end Fast and Priority processing for EU data residency on GPT-5.2 and GPT-5.4."
   },
@@ -133,7 +141,7 @@
    "id": "2026-11-18",
    "date": "2026-11-18",
    "href": "/briefings/2026-11-18/",
-   "date_line": "November 18, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 18, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 18, 2026",
    "summary": "OpenAI launched GPT-6.2 Astra at $8.00 input and $40.00 output per million tokens, 20% below GPT-6 Astra, and GPT-6.2 Sol at the same price as GPT-6.1 Sol. DeepSeek stopped billing searches and page fetches that its models run through server-side tools."
   },
@@ -141,7 +149,7 @@
    "id": "2026-11-17",
    "date": "2026-11-17",
    "href": "/briefings/2026-11-17/",
-   "date_line": "November 17, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 17, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 17, 2026",
    "summary": "Alibaba added batch prices for its new Qwen4-Max in its China (Beijing) region at half the regional list price, and Perplexity published per-run prices for its new Monitor API. No vendor changed a list price on an existing tracked model since Monday."
   },
@@ -149,7 +157,7 @@
    "id": "2026-11-16",
    "date": "2026-11-16",
    "href": "/briefings/2026-11-16/",
-   "date_line": "November 16, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 16, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 16, 2026",
    "summary": "Alibaba priced its new Qwen4-Max flagship at $1.50 input and $4.50 output per million tokens, 25% below Qwen3.8-Max, and Google pushed several preview speech model shutdowns back to December 18. No vendor changed a list price on an existing tracked model since Friday."
   },
@@ -157,7 +165,7 @@
    "id": "2026-11-13",
    "date": "2026-11-13",
    "href": "/briefings/2026-11-13/",
-   "date_line": "November 13, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 13, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 13, 2026",
    "summary": "Google made Gemini 4 Hydrogen generally available at $1.50 input and $7.50 output per million tokens, and DeepSeek opened web search, file input, URL reading and speech APIs to developers. No vendor changed a list price on an existing tracked model since Thursday."
   },
@@ -165,7 +173,7 @@
    "id": "2026-11-12",
    "date": "2026-11-12",
    "href": "/briefings/2026-11-12/",
-   "date_line": "November 12, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 12, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 12, 2026",
    "summary": "Google released Gemini Decision, a model for yes or no, category and rubric judgments that bills only input, at $0.10 per million tokens, and produces zero output tokens. No vendor changed a list price on an existing tracked model since Wednesday."
   },
@@ -173,7 +181,7 @@
    "id": "2026-11-11",
    "date": "2026-11-11",
    "href": "/briefings/2026-11-11/",
-   "date_line": "November 11, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 11, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 11, 2026",
    "summary": "Google released Gemini 4 Carbon at an introductory $2 input and $10 output per million tokens through November 30, rising to $4 and $20 on December 1, the same prices as Gemini 4 Argon. No vendor changed a list price on an existing tracked model since Tuesday."
   },
@@ -181,7 +189,7 @@
    "id": "2026-11-10",
    "date": "2026-11-10",
    "href": "/briefings/2026-11-10/",
-   "date_line": "November 10, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 10, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 10, 2026",
    "summary": "Anthropic released Claude Fable 5.2 at $8 input and $40 output per million tokens, 20% below Fable 5.1, and Meta added Muse Ember 1.0 at $0.10 input and $0.50 output. No vendor changed a list price on an existing tracked model since Monday."
   },
@@ -189,7 +197,7 @@
    "id": "2026-11-09",
    "date": "2026-11-09",
    "href": "/briefings/2026-11-09/",
-   "date_line": "November 9, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 9, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 9, 2026",
    "summary": "No vendor changed a standard list price on a tracked model since Friday. StepFun moved the start of StepAudio 3 billing to Monday, November 16, and Google now routes its Gemini Embedding 2 preview to the released model at the same rates."
   },
@@ -197,7 +205,7 @@
    "id": "2026-11-06",
    "date": "2026-11-06",
    "href": "/briefings/2026-11-06/",
-   "date_line": "November 6, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 6, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 6, 2026",
    "summary": "No vendor changed a standard list price on a tracked model since Thursday. Mistral Large 4 moved from Public Preview to generally available at the same list price, and the near-term calendar (StepAudio billing Sunday, Gemini 2.5 auto-route December 1) is unchanged."
   },
@@ -205,7 +213,7 @@
    "id": "2026-11-05",
    "date": "2026-11-05",
    "href": "/briefings/2026-11-05/",
-   "date_line": "November 5, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 5, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 5, 2026",
    "summary": "No vendor changed a standard list price on a tracked model since Wednesday. OpenAI published two new image models, GPT-Image-2.6 Sunburst and Flare, and the near-term calendar (StepAudio billing Sunday, Gemini 2.5 auto-route December 1) is unchanged."
   },
@@ -213,7 +221,7 @@
    "id": "2026-11-04",
    "date": "2026-11-04",
    "href": "/briefings/2026-11-04/",
-   "date_line": "November 4, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 4, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 4, 2026",
    "summary": "No vendor changed a standard list price on a tracked model since Tuesday. Tencent listed its new Hy4 model at the preview price with a 50% discount through December 31, and Google will route requests for Gemini 2.5 Pro and 2.5 Flash to newer models from December 1."
   },
@@ -221,7 +229,7 @@
    "id": "2026-11-03",
    "date": "2026-11-03",
    "href": "/briefings/2026-11-03/",
-   "date_line": "November 3, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 3, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 3, 2026",
    "summary": "No vendor changed a standard list price on a tracked model since Monday, and no new public model launched. Anthropic added message threads to its API in beta with no change to pricing, and StepFun starts billing its StepAudio 3 voice models on Sunday."
   },
@@ -229,7 +237,7 @@
    "id": "2026-11-02",
    "date": "2026-11-02",
    "href": "/briefings/2026-11-02/",
-   "date_line": "November 2, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "November 2, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, November 2, 2026",
    "summary": "No vendor changed a standard list price on a tracked model over the weekend. DeepSeek's Search and Fetch billing was due to start on Saturday, Moonshot's K2 cutoff for new accounts passed, and Mistral set April 30, 2027 as the retirement date for Mistral Medium 3.5 and Mistral Large 3."
   },
@@ -237,7 +245,7 @@
    "id": "2026-10-30",
    "date": "2026-10-30",
    "href": "/briefings/2026-10-30/",
-   "date_line": "October 30, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 30, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 30, 2026",
    "summary": "Mistral cut the list price of Mistral Large 4 by about half on Thursday, the only token price change since Thursday's brief. Tomorrow, DeepSeek starts billing Search and Fetch and Moonshot closes K2 to new accounts. Moonshot's Batch API now covers K3 and K3.1 Pro."
   },
@@ -245,7 +253,7 @@
    "id": "2026-10-29",
    "date": "2026-10-29",
    "href": "/briefings/2026-10-29/",
-   "date_line": "October 29, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 29, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 29, 2026",
    "summary": "No token price I could confirm changed since Wednesday, and no new model launched. Saturday's DeepSeek Search and Fetch billing and Moonshot's K2 cutoff for new accounts are two days out and unchanged. Google added a daily cap to Search grounding."
   },
@@ -253,7 +261,7 @@
    "id": "2026-10-28",
    "date": "2026-10-28",
    "href": "/briefings/2026-10-28/",
-   "date_line": "October 28, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 28, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 28, 2026",
    "summary": "No token price I could confirm changed since Tuesday, and no new model launched. On Saturday, DeepSeek starts billing Search and Fetch calls and Moonshot closes K2 models to new accounts. Moonshot also reworked how it bills web search."
   },
@@ -261,7 +269,7 @@
    "id": "2026-10-27",
    "date": "2026-10-27",
    "href": "/briefings/2026-10-27/",
-   "date_line": "October 27, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 27, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 27, 2026",
    "summary": "OpenAI launched GPT-6.1 Terra at half the price of GPT-6.1 Sol. No other token price I could confirm changed since Monday, and two deadlines land Saturday: DeepSeek starts billing Search and Fetch calls, and Moonshot closes K2 models to new accounts."
   },
@@ -269,7 +277,7 @@
    "id": "2026-10-26",
    "date": "2026-10-26",
    "href": "/briefings/2026-10-26/",
-   "date_line": "October 26, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 26, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 26, 2026",
    "summary": "No vendor changed a token price on any model I track since Friday. Moonshot launched Kimi K3.1 Pro at one-third less than Kimi K3 and set an end-of-December retirement for its K2 models, a two-month window that rewards buyers who can switch vendors quickly."
   },
@@ -277,15 +285,15 @@
    "id": "2026-10-26-weekly-model-cost",
    "date": "2026-10-26",
    "href": "/articles/2026-10-26-Weekly-Model-Cost-Brief.html",
-   "date_line": "October 26, 2026 \u00b7 JerryWLambert.com AI Briefing",
-   "title": "Weekly Model Cost Brief: October 19\u201325, 2026",
+   "date_line": "October 26, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Weekly Model Cost Brief: October 19–25, 2026",
    "summary": "OpenAI's October 23 Shutdowns Take Effect, and the Walk-Up Spreads to Mistral, Google and Moonshot"
   },
   {
    "id": "2026-10-23",
    "date": "2026-10-23",
    "href": "/briefings/2026-10-23/",
-   "date_line": "October 23, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 23, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 23, 2026",
    "summary": "No vendor changed a token price on any model I track today. OpenAI's October 23 shutdown date for gpt-4.1-nano, o4-mini and gpt-image-1 has arrived, and Perplexity retires its routes to seven older OpenAI models at 7:00 PM CT tonight."
   },
@@ -293,7 +301,7 @@
    "id": "2026-10-22",
    "date": "2026-10-22",
    "href": "/briefings/2026-10-22/",
-   "date_line": "October 22, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 22, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 22, 2026",
    "summary": "No vendor changed a token price on any model I track today. Alibaba listed Qwen3.8-27B at $0.50 input and $3.00 output per million tokens, and OpenAI's gpt-4.1-nano, o4-mini and gpt-image-1 stop at 7:00 PM CT tonight."
   },
@@ -301,7 +309,7 @@
    "id": "2026-10-21",
    "date": "2026-10-21",
    "href": "/briefings/2026-10-21/",
-   "date_line": "October 21, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 21, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 21, 2026",
    "summary": "Mistral ended its sale on Mistral Large 4, so its list price of $1.36 input, $0.14 cached and $4.18 output per million tokens now applies, twice Tuesday's sale price. No other tracked token price changed, and Xiaomi retired MiMo-V2.5-Pro and MiMo-V2.5 overnight."
   },
@@ -309,7 +317,7 @@
    "id": "2026-10-20",
    "date": "2026-10-20",
    "href": "/briefings/2026-10-20/",
-   "date_line": "October 20, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 20, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 20, 2026",
    "summary": "No vendor changed an existing token price since Monday and no new publicly priced model appeared. Google now warns that the Gemini Omni Flash and Veo 3.1 previews shut down this Thursday, October 22, and Google lists Gemini Omni Flash as stable."
   },
@@ -317,7 +325,7 @@
    "id": "2026-10-19",
    "date": "2026-10-19",
    "href": "/briefings/2026-10-19/",
-   "date_line": "October 19, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 19, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 19, 2026",
    "summary": "MiniMax launched MiniMax-M3.1-Flash at $0.15 input and $0.60 output per million tokens, DeepSeek set November 1 as the billing start for search and fetch calls made through coding tools, and no vendor changed an existing token price since Friday."
   },
@@ -325,7 +333,7 @@
    "id": "2026-10-16",
    "date": "2026-10-16",
    "href": "/briefings/2026-10-16/",
-   "date_line": "October 16, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 16, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 16, 2026",
    "summary": "No vendor changed a token price overnight. Anthropic took Claude Opus 5.5 fast mode out of research preview at $8 / $40, DeepSeek launched per-request Search and Fetch APIs, and Meta released open weights for Muse Spark."
   },
@@ -333,7 +341,7 @@
    "id": "2026-10-15",
    "date": "2026-10-15",
    "href": "/briefings/2026-10-15/",
-   "date_line": "October 15, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 15, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 15, 2026",
    "summary": "TypeSafe shipped Jev 1.14 at the same price as 1.13, while Meta's Muse Wonder, Google's Gemini 4 Argon launch price, and OpenAI's January 2027 shutdowns for GPT-4.1 and GPT-4o remain on the vendor pages."
   },
@@ -341,7 +349,7 @@
    "id": "2026-10-14",
    "date": "2026-10-14",
    "href": "/briefings/2026-10-14/",
-   "date_line": "October 14, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 14, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 14, 2026",
    "summary": "Google released Gemini 4 Argon at a launch price of $2.00 input and $10.00 output per million tokens through November 30, rising to $4.00 and $20.00 on December 1."
   },
@@ -349,7 +357,7 @@
    "id": "2026-10-13",
    "date": "2026-10-13",
    "href": "/briefings/2026-10-13/",
-   "date_line": "October 13, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 13, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 13, 2026",
    "summary": "Meta opened Muse Wonder on its pay-as-you-go API at $4.00 input and $20.00 output per million tokens. Correction: Z.ai moved ten GLM models in its price list rather than dropping them; their prices are unchanged."
   },
@@ -357,7 +365,7 @@
    "id": "2026-10-12",
    "date": "2026-10-12",
    "href": "/briefings/2026-10-12/",
-   "date_line": "October 12, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 12, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 12, 2026",
    "summary": "Google retired gemini-3.5-flash and gemini-3.7-flash from its price list and now routes them to 3.6 and 3.8 Flash. No other list-price change forces a budget rewrite today; Z.ai is on watch."
   },
@@ -365,7 +373,7 @@
    "id": "2026-10-09",
    "date": "2026-10-09",
    "href": "/briefings/2026-10-09/",
-   "date_line": "October 9, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 9, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 9, 2026",
    "summary": "No list price changed today. OpenAI adds a GPT-6.1 Sol Ultrafast tier at six times Standard, and Google sets an October 23 shutdown for a Deep Research preview."
   },
@@ -373,7 +381,7 @@
    "id": "2026-10-08",
    "date": "2026-10-08",
    "href": "/briefings/2026-10-08/",
-   "date_line": "October 8, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 8, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 8, 2026",
    "summary": "Anthropic launches Claude Haiku 5.5 at a tenth of Haiku 4.5's price and halves the cost of Sonnet 5.5 cache hits."
   },
@@ -381,7 +389,7 @@
    "id": "2026-10-07",
    "date": "2026-10-07",
    "href": "/briefings/2026-10-07/",
-   "date_line": "October 7, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 7, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 7, 2026",
    "summary": "Perplexity halves its Decisions API price. Google drops an October image shutdown and raises the cost of a 4K image."
   },
@@ -389,7 +397,7 @@
    "id": "2026-10-06",
    "date": "2026-10-06",
    "href": "/briefings/2026-10-06/",
-   "date_line": "October 6, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 6, 2026 · JerryWLambert.com AI Briefing",
    "title": "Daily Model Brief, October 6, 2026",
    "summary": "Mistral Large 4 lands at a discount. Three OpenAI models retire October 22."
   },
@@ -411,8 +419,8 @@
    "id": "the-35-ways-ai-models-charge",
    "date": "2026-10-24",
    "href": "/briefings/the-35-ways-ai-models-charge/",
-   "date_line": "October 24, 2026 \u00b7 JerryWLambert.com AI Briefing",
-   "title": "The 35 Ways AI Is Charged Today\u2026So Far",
+   "date_line": "October 24, 2026 · JerryWLambert.com AI Briefing",
+   "title": "The 35 Ways AI Is Charged Today…So Far",
    "summary": "Every way I can document that AI vendors turn usage into a charge, numbered 1 to 35 and ranked by how often each one shows up across my full tracked population, with what to watch, how to optimize and what to avoid for each one.",
    "pdf": "/briefings/the-35-ways-ai-models-charge/The-35-Ways-AI-Models-Charge.pdf"
   },
@@ -420,7 +428,7 @@
    "id": "28-ways-ai-gets-billed",
    "date": "2026-10-24",
    "href": "/briefings/28-ways-ai-gets-billed/",
-   "date_line": "October 24, 2026 \u00b7 JerryWLambert.com AI Briefing",
+   "date_line": "October 24, 2026 · JerryWLambert.com AI Briefing",
    "title": "28 Ways AI Gets Billed",
    "summary": "Every pricing mechanism I can document across 106 models from 18 vendors, ranked from most common to most obscure, with what to watch, how to optimize and what to avoid for each one.",
    "pdf": "/briefings/28-ways-ai-gets-billed/The-28-Ways-AI-Models-Charge.pdf",
