@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-14",
+   "date": "2026-12-14",
+   "href": "/briefings/2026-12-14/",
+   "date_line": "December 14, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 14, 2026",
+   "summary": "OpenAI released GPT-6.3 Astra at GPT-6.2 Astra's price ($8.00 input and $40.00 output per million tokens) and Perplexity added it, MiniMax listed MiniMax-M4-Highspeed at twice MiniMax-M4's rates, and DeepSeek updated its Flash model at unchanged prices. Meta removes its Muse Spark Contributor-mode variants on Wednesday, December 16, Perplexity dropped GPT-5, Alibaba's decision-model-preview reaches its retirement date today, and Grok Bot shipped version 1.11.1. No vendor changed a list token price on an existing text model since Friday."
+  },
+  {
    "id": "2026-12-11",
    "date": "2026-12-11",
    "href": "/briefings/2026-12-11/",
