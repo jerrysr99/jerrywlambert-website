@@ -6,7 +6,37 @@
     <atom:link href="https://jerrywlambert.com/posts/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Executive field notes on AI transformation, from someone running production AI workloads — not commenting from the sidelines.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:22:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:52:49 +0000</lastBuildDate>
+    <item>
+      <title>Retail AI Plans Don't Tell You What You Get For The Money</title>
+      <link>https://jerrywlambert.com/posts/retail-ai-plans-dont-tell-you-what-you-get-for-the-money.html</link>
+      <guid isPermaLink="true">https://jerrywlambert.com/posts/retail-ai-plans-dont-tell-you-what-you-get-for-the-money.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:50:00 -0600</pubDate>
+      <description>Open the plan page of a retail AI subscription. You see the price. You see how the tiers compare. You never see what the price buys.</description>
+      <content:encoded><![CDATA[        <p>Open the plan page of a retail AI subscription. You see the price. You see how the tiers compare. You never see what the price buys.</p>
+
+        <p>The tiers come as multiples. "4x Plus." "15x Plus." "5x Pro usage." "20x (Pro plan)." "More weekly usage than Plus." Every tier is measured against another tier, and the tier at the bottom is a "Base," a "1x," or a plan you are not buying.</p>
+
+        <p>The multiple is published. The thing being multiplied is not.</p>
+
+        <p>There is no count of tasks, no number of documents, no hours of work. Just a ratio between two things you cannot see.</p>
+
+        <p>I spent 40 years in telecom billing operations. A Tariff exists so a buyer can read the quantity, the unit and the price before paying. Nobody would buy a phone plan sold as "5x the minutes of Basic" when nobody will say how many minutes Basic includes.</p>
+
+        <p>It is not hard to state a quantity. One plan page that lists AI usage only as multiples also lists storage in gigabytes and terabytes, and credits at fixed monthly amounts. Those are numbers a buyer can hold. Stating a quantity is plainly possible.</p>
+
+        <p>Here is why the missing base matters.</p>
+
+        <p>A relative tier has 2 parts. A multiplier and a base. The page publishes the multiplier. The price is published. The base is not.</p>
+
+        <p>Halve the base and nothing on the page has to change. The label still says 15x. The price stays the same. Every tier above the base shrinks with it, because every tier is a multiple of it. And a base can rise as easily as it falls. The point is that only one party can read it.</p>
+
+        <p>Until the base is published, the price is real. The usage is a label.</p>
+
+        <p>What do you get for the money on your plan? Have you ever been told?</p>
+
+        <p><a href="https://jerrywlambert.com">https://jerrywlambert.com</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>The human definition of mathematics has been surpassed by AI.</title>
       <link>https://jerrywlambert.com/posts/the-human-definition-of-mathematics-has-been-surpassed-by-ai.html</link>
