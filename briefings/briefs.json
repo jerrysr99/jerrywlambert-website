@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-16",
+   "date": "2026-12-16",
+   "href": "/briefings/2026-12-16/",
+   "date_line": "December 16, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 16, 2026",
+   "summary": "Google released Gemini Decision 2, made Lyria 4 generally available at $0.10 per request, and added its invite-only Contributor Tier to Gemini 4 Carbon and Gemini 4 Neon at half Standard rates. Meta's free period for Muse Ember 1.1 ended, so $0.07 input and $0.35 output per million tokens now apply, and Alibaba listed Kimi K3.1 Pro Prime at twice Kimi K3.1 Pro's rates. Standard list token prices on existing text models are unchanged since Tuesday. Google confirmed that Gemini 4 Argon now routes to Gemini 4 Carbon and that Lyria RealTime is shut down, and Meta removes its Muse Spark Contributor-mode variants at 8 AM Pacific today."
+  },
+  {
    "id": "2026-12-15",
    "date": "2026-12-15",
    "href": "/briefings/2026-12-15/",
