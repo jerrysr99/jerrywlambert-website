@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-17",
+   "date": "2026-12-17",
+   "href": "/briefings/2026-12-17/",
+   "date_line": "December 17, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 17, 2026",
+   "summary": "TypeSafe released Jev 1.16 at an introductory $0.021 per million input tokens through December 31, and Google made Gemini Live 1 generally available and released Gemini Live Duplex 1. Perplexity's free period for DeepSeek V4.1 Flash and GLM 5.3 Flash on its Orchestrator API ended, so list prices now apply, and Perplexity added Hydra 1 Flash. Meta priced Muse Video 2 at $0.08 per second. Cohere released Parse 5.1 and set February 15, 2027 for Parse 5.0's deprecation, and OpenAI confirmed its self-serve fine-tuning API has shut down. Apart from a higher cached rate for GLM-5.4 on Mistral, Standard list token prices on existing text models are unchanged since Wednesday."
+  },
+  {
    "id": "2026-12-16",
    "date": "2026-12-16",
    "href": "/briefings/2026-12-16/",
