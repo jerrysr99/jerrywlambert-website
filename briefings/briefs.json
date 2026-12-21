@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-21",
+   "date": "2026-12-21",
+   "href": "/briefings/2026-12-21/",
+   "date_line": "December 21, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 21, 2026",
+   "summary": "Google released Gemini Helium (gemini-helium) as generally available at $1.50 input, $0.075 cached input and $7.50 output per million tokens, matching Gemini 4 Hydrogen, which it succeeds. OpenAI replaced gpt-live-1.1 with gpt-live-1.2 (adding live video at $0.07 per minute), Mistral released its Voxtral 3.1 audio family in Public Preview, StepFun made stepaudio-3-chat generally available ($0.50 input and $3.50 output), and Google enabled Live Duplex standby billing ($0.02 per minute). Standard list token prices on existing text models are unchanged since Friday."
+  },
+  {
    "id": "2026-12-18",
    "date": "2026-12-18",
    "href": "/briefings/2026-12-18/",
