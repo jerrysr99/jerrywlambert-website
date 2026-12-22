@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-22",
+   "date": "2026-12-22",
+   "href": "/briefings/2026-12-22/",
+   "date_line": "December 22, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 22, 2026",
+   "summary": "Anthropic launched Claude Opus 5.6 (claude-opus-5-6) at $4.00 input, $0.20 cached input and $20.00 output per million tokens and Claude Sonnet 5.6 (claude-sonnet-5-6) at $2.00 input, $0.10 cached input and $10.00 output, matching the 5.5 generation on list price. OpenAI launched invite-only GPT-6.2 Cyber ($40.00 input and $200.00 output Short) and replaced gpt-6.2-astra-law with gpt-6.3-astra-law ($8.00 input and $40.00 output Short), while Moonshot listed kimi-k3.2-flash as not yet available on its API. Standard list token prices on existing models are unchanged since Monday."
+  },
+  {
    "id": "2026-12-21",
    "date": "2026-12-21",
    "href": "/briefings/2026-12-21/",
