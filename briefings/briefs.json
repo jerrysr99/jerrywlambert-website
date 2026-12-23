@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "href": "/briefings/2026-12-23/",
+   "date_line": "December 23, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 23, 2026",
+   "summary": "No new billed models, token price changes or first-party retirement-date changes landed overnight across tracked vendors. Anthropic's Claude Opus 5.6 and Sonnet 5.6 remain at unchanged 5.5 prices, while Tencent's China price list dropped hy4-preview and two DeepSeek-V4-Flash rows, Alibaba removed free quotas on many Model Studio rows and added happyoyster-1.5-adventure per-time and per-second billing, and Microsoft Foundry removed hosted retirement dates for five Claude entries. OpenAI's dots help page adds Business Standard and Premium listings plus macOS meeting notes."
+  },
+  {
    "id": "2026-12-22",
    "date": "2026-12-22",
    "href": "/briefings/2026-12-22/",
