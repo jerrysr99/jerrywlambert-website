@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-24",
+   "date": "2026-12-24",
+   "href": "/briefings/2026-12-24/",
+   "date_line": "December 24, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 24, 2026",
+   "summary": "Quiet overnight on token pricing: no new billed models, token list-price changes or first-party retirement-date changes landed across tracked vendors. Among updates that were not token list-price changes, Tencent Cloud's China models page removed the hy4-preview entry and two DeepSeek-V4-Flash entries, and its China price list relabels Hy4 flash as Hy4.1 flash at the same prices; StepFun added a resold deepseek-v4.1-flash listing; Alibaba added HappyWan 4K video tiers; and Perplexity (reseller) added image and video Search API endpoints. xAI announced a holiday promotion of 2x Grok Bot usage on individual plans through January 4, which is not a price change."
+  },
+  {
    "id": "2026-12-23",
    "date": "2026-12-23",
    "href": "/briefings/2026-12-23/",
