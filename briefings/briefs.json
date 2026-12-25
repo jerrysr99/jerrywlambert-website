@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-25",
+   "date": "2026-12-25",
+   "href": "/briefings/2026-12-25/",
+   "date_line": "December 25, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 25, 2026",
+   "summary": "Alibaba Cloud Model Studio added two third-party MindLab text models (mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra) to its International pricing at $4.00 input and $20.00 output per million tokens. No existing token list prices or first-party retirement dates changed across tracked vendors. DeepSeek added image search to its Search API at the same $0.75 per 1,000 requests rate as text search."
+  },
+  {
    "id": "2026-12-24",
    "date": "2026-12-24",
    "href": "/briefings/2026-12-24/",
