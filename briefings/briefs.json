@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-28",
+   "date": "2026-12-28",
+   "href": "/briefings/2026-12-28/",
+   "date_line": "December 28, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 28, 2026",
+   "summary": "Moonshot launched Kimi K3.2 Flash (kimi-k3.2-flash) on the Kimi API Platform at $0.30 input, $1.20 output and $0.006 cached input per million tokens. Alibaba Cloud Model Studio now lists $4.00 per million tokens, up from $0.20, for creating a 5-minute explicit cache in thinking mode on mindlab/macaron-v1.1-venti-max and mindlab/macaron-v1.1-venti-ultra, whose input and output prices stay $4.00 and $20.00. No first-party retirement date changed, and Moonshot still plans to retire all Kimi K2 models by the end of December 2026."
+  },
+  {
    "id": "2026-12-25",
    "date": "2026-12-25",
    "href": "/briefings/2026-12-25/",
