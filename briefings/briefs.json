@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "href": "/briefings/2026-12-29/",
+   "date_line": "December 29, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 29, 2026",
+   "summary": "No standard token list price changed on an existing generally available text or chat model since Monday's brief at any vendor I could confirm. Alibaba Cloud Model Studio now lists International batch file prices for qwen3.8-max at $1.00 input and $3.00 output per million tokens, and Tencent Cloud's China site added yuan prices for kimi-k3.2-flash. Perplexity removed pplx-decider-flash-v1.2 from its Decisions API model and price lists, naming a sunset date of Monday, December 28, 2026."
+  },
+  {
    "id": "2026-12-28",
    "date": "2026-12-28",
    "href": "/briefings/2026-12-28/",
