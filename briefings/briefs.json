@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2026-12-30",
+   "date": "2026-12-30",
+   "href": "/briefings/2026-12-30/",
+   "date_line": "December 30, 2026 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, December 30, 2026",
+   "summary": "No standard token list price changed on an existing generally available text or chat model since Tuesday's brief at any vendor I could confirm. Alibaba Cloud Model Studio added per-image prices for a new image model, qwen-image-3.5, and Google now states its Search grounding price per search query rather than per request, at an unchanged $14 per 1,000. Perplexity deprecated the 30-minute cache lifetime for Anthropic models on its Orchestrator API, and two dated retirements arrive tomorrow, Thursday, December 31."
+  },
+  {
    "id": "2026-12-29",
    "date": "2026-12-29",
    "href": "/briefings/2026-12-29/",
