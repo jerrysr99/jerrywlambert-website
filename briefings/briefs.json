@@ -2,6 +2,14 @@
  "featured": "the-35-ways-ai-models-charge",
  "entries": [
   {
+   "id": "2027-01-01",
+   "date": "2027-01-01",
+   "href": "/briefings/2027-01-01/",
+   "date_line": "January 1, 2027 · JerryWLambert.com AI Briefing",
+   "title": "Daily Model Brief, January 1, 2027",
+   "summary": "Google and TypeSafe's previously announced price increases took effect on January 1, 2027, doubling several token prices. xAI listed Grok 5 Beta, available only to selected enterprise teams, at 50% off its list price, and Amazon Bedrock added Moonshot's Kimi K3.2 Flash. Moonshot still has not said whether it retired the Kimi K2 series."
+  },
+  {
    "id": "2026-12-31",
    "date": "2026-12-31",
    "href": "/briefings/2026-12-31/",
